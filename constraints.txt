@@ -51,7 +51,7 @@ pluggy==1.7.0
     # via pytest
 prometheus-client==0.26.0
     # via -r requirements.txt
-pydantic==2.14.3
+pydantic==2.14.4
     # via
     #   -r requirements.txt
     #   fastapi
